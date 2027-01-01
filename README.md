@@ -1,9 +1,4 @@
-## Live Demo
-
-[Open Text-to-SQL Generator](https://gururajkhule-text-to-sql-generator.hf.space)
-
-
-
+---
 title: Text-to-SQL Generator
 emoji: 🧠
 colorFrom: blue
@@ -13,7 +8,7 @@ sdk_version: 6.34.0
 python_version: "3.12"
 app_file: app.py
 pinned: false
-
+---
 
 # AI-Powered Text-to-SQL Generator
 
