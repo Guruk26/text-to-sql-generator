@@ -10,6 +10,10 @@ app_file: app.py
 pinned: false
 ---
 
+## Live Demo
+
+[Open Text-to-SQL Generator](https://gururajkhule-text-to-sql-generator.hf.space)
+
 # AI-Powered Text-to-SQL Generator
 
 Convert natural-language questions into SQL using Google Gemini, LangChain and SQLGlot. The application returns a query, an explanation, tables used and filtering conditions.
