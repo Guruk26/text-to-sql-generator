@@ -1,3 +1,7 @@
+## Live Demo
+
+[Open Text-to-SQL Generator](https://gururajkhule-text-to-sql-generator.hf.space)
+
 ---
 title: Text-to-SQL Generator
 emoji: 🧠
